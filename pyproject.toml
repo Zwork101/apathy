@@ -1,0 +1,37 @@
+[project]
+name = "apathy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nathan Zilora", email = "zwork101@gmail.com" }
+]
+license = "LGPL-3.0-or-later"
+license-files = ["LICENSE.md"]
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.13.2",
+    "multidict>=6.7.0",
+    "uvicorn>=0.38.0",
+]
+classifiers = [
+    "License :: OSI Approved :: GNU Lesser General Public License v3 or later (LGPLv3+)",
+]
+
+
+[tool.pyright]
+reportUnreachable=false
+
+[build-system]
+requires = ["uv_build>=0.9.13,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+select = ["ALL"]
+ignore = [
+    "D100", # Remove later
+    "D101", # Remove later
+    "D102", # Remove later
+    "D103", # Remove later
+    "COM812",  # Don't like it
+]
